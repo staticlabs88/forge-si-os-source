@@ -1,4 +1,4 @@
-# Forge SI OS · 0.3.1 U19 RC5.11b amd64
+# Forge SI OS · 0.3.1 U19 RC5.11c amd64
 
 Obtain these nine archives together with this manifest for the installation image in ISO.sha256. Seven contain source and two contain notices. Four upstream volumes have earlier names because their bytes are unchanged. DELIVERY.sha256 covers all nine files. SHA256SUMS is the original five-file subset.
 
@@ -21,4 +21,4 @@ This revision changes the ISO checksum record in Integration.zip. Both copies of
 - Embedded-MPL.zip contains registry source archives for the 16 observed MPL versions.
 - Embedded-notices.zip maps 218 observed crate versions to applicable upstream documents. The index uses paths relative to the Linux filesystem. String evidence cannot identify every build input. See associated project notices for additional credits.
 
-RC5.11b covers two computers with one private activation code. The proprietary activation panel supports direct activation or importing a signed file. The implementation sources are unchanged from RC5.11. Integration.zip records the RC5.11b ISO checksum. Use the eight other archives from the RC5.10 source release, verified by DELIVERY.sha256.
+RC5.11c covers two computers with one private activation code. The proprietary activation panel supports direct activation or importing a signed file. The implementation sources are unchanged from RC5.11. Integration.zip records the RC5.11c ISO checksum. Use the eight other archives from the RC5.10 source release, verified by DELIVERY.sha256.
