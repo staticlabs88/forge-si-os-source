@@ -21,4 +21,4 @@ This revision changes the ISO checksum record in Integration.zip. Both copies of
 - Embedded-MPL.zip contains registry source archives for the 16 observed MPL versions.
 - Embedded-notices.zip maps 218 observed crate versions to applicable upstream documents. The index uses paths relative to the Linux filesystem. String evidence cannot identify every build input. See associated project notices for additional credits.
 
-RC5.11c covers two computers with one private activation code. The proprietary activation panel supports direct activation or importing a signed file. The implementation sources are unchanged from RC5.11. Integration.zip records the RC5.11c ISO checksum. Use the eight other archives from the RC5.10 source release, verified by DELIVERY.sha256.
+This RC5.11c image includes the revised proprietary licence and activation interface. Match the image by ISO.sha256. Earlier orders retain their original terms. The open-source components are unchanged. Use this Integration.zip and the eight other archives listed in DELIVERY.sha256.
