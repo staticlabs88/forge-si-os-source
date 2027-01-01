@@ -21,4 +21,4 @@ This revision changes the ISO checksum record in Integration.zip. Both copies of
 - Embedded-MPL.zip contains registry source archives for the 16 observed MPL versions.
 - Embedded-notices.zip maps 218 observed crate versions to applicable upstream documents. The index uses paths relative to the Linux filesystem. String evidence cannot identify every build input. See associated project notices for additional credits.
 
-This RC5.11c image includes the revised proprietary licence and activation interface. Match the image by ISO.sha256. Earlier orders retain their original terms. The open-source components are unchanged. Use this Integration.zip and the eight other archives listed in DELIVERY.sha256.
+This customer revision keeps the RC5.11c version and licence. It updates the desktop and removes private applications and their exclusive dependencies. Use the matching Integration.zip and Forge-SI-OS-U19-RC5-Licences.zip here, together with the seven unchanged volumes identified by DELIVERY.sha256. Earlier orders retain their terms. Verify the complete image against ISO.sha256.
